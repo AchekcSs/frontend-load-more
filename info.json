@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Anton",
+    "age": 18,
+    "location": "Dnipro"
+  },
+  {
+    "name": "Misha",
+    "age": 19,
+    "location": "Dnipro"
+  },
+  {
+    "name": "Illia",
+    "age": 18,
+    "location": "Kherson"
+  },
+  {
+    "name": "Rostyslav",
+    "age": 20,
+    "location": "Dnipro"
+  },
+  {
+    "name": "Oscar",
+    "age": 21,
+    "location": "Kharkiv"
+  },
+  {
+    "name": "Pavlo",
+    "age": 19,
+    "location": "Lviv"
+  }
+]

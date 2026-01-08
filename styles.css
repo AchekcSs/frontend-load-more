@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.block {
+  margin: 0 auto;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 1rem 2rem;
+}
+
+.list__item {
+  font-size: 1.5rem;
+}
+
+.btn {
+  padding-block: 0.8rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: white;
+}
+
+.btn:hover {
+  background-color: #f5f5f5;
+  ;
+}
+
+.btn:active {
+  background-color: #f0f0f0;
+  ;
+}
